@@ -1,0 +1,5 @@
+n1=int(input("Digite um numero:"))
+d=(n1*2)
+t=(n1*3)
+rq=(n1**0.5)
+print("Dobro:{}  Triplo:{} Raiz quadrada:{}".format(d,t,rq))

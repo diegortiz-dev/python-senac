@@ -1,0 +1,7 @@
+nome=input("Qual seu nome:")
+print("Seu nome maiusculo:{}".format(nome.upper()))
+print("Seu nome minusculo:{}".format(nome.lower()))
+nomecontagem=nome.replace(" ","")
+print("Seu nome tem {} digitos".format(len(nomecontagem)))
+separado=nome.split()
+print("Seu primeiro nome é {}".format(separado[0]))
